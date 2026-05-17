@@ -1,0 +1,15 @@
+C:\Users\gilbe\C# projects\LotteryPattern\bin\Debug\net10.0\LotteryPattern.exe
+C:\Users\gilbe\C# projects\LotteryPattern\bin\Debug\net10.0\LotteryPattern.deps.json
+C:\Users\gilbe\C# projects\LotteryPattern\bin\Debug\net10.0\LotteryPattern.runtimeconfig.json
+C:\Users\gilbe\C# projects\LotteryPattern\bin\Debug\net10.0\LotteryPattern.dll
+C:\Users\gilbe\C# projects\LotteryPattern\bin\Debug\net10.0\LotteryPattern.pdb
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.AssemblyInfoInputs.cache
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.AssemblyInfo.cs
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.csproj.CoreCompileInputs.cache
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.sourcelink.json
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.dll
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\refint\LotteryPattern.dll
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.pdb
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\LotteryPattern.genruntimeconfig.cache
+C:\Users\gilbe\C# projects\LotteryPattern\obj\Debug\net10.0\ref\LotteryPattern.dll

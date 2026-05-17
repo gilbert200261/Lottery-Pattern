@@ -1,0 +1,23 @@
+[
+  {
+    "DrawId": 5001,
+    "DrawDate": "2026-05-10",
+    "WinningNumbers": "7-3-2",
+    "Shift": "Midday",
+    "NumSum": 12
+  },
+  {
+    "DrawId": 5002,
+    "DrawDate": "2026-05-10",
+    "WinningNumbers": "1-9-4",
+    "Shift": "Evening",
+    "NumSum": 14
+  },
+  {
+    "DrawId": 5003,
+    "DrawDate": "2026-05-11",
+    "WinningNumbers": "0-3-5",
+    "Shift": "Midday",
+    "NumSum": 8
+  }
+]
